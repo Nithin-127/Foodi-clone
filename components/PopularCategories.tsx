@@ -36,17 +36,17 @@ const PopularCategories = () => {
                     Customer Favorites
                 </h5>
                 <h2 className="text-[36px] md:text-[48px] font-bold text-[#000000]">
-                    Popular Catagories
+                    Popular Categories
                 </h2>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
                 {categories.map((category) => (
                     <div
                         key={category.id}
-                        className="bg-white rounded-[40px] p-8 flex flex-col items-center justify-center shadow-[0_10px_40px_rgba(0,0,0,0.05)] hover:scale-105 transition-transform cursor-pointer border border-[#F5F5F5]"
+                        className="bg-white rounded-[40px] p-6 md:p-8 flex flex-col items-center justify-center shadow-[0_10px_40px_rgba(0,0,0,0.05)] hover:scale-105 transition-transform cursor-pointer border border-[#F5F5F5]"
                     >
-                        <div className="w-32 h-32 bg-[#C1FFC9] rounded-full flex items-center justify-center mb-6 overflow-hidden">
+                        <div className="w-28 h-28 md:w-32 md:h-32 bg-[#C1FFC9] rounded-full flex items-center justify-center mb-4 md:mb-6 overflow-hidden">
                             <Image
                                 src={category.image}
                                 alt={category.title}
@@ -55,10 +55,10 @@ const PopularCategories = () => {
                                 className="object-contain"
                             />
                         </div>
-                        <h3 className="text-[20px] font-bold text-[#1E1E1E] mb-2 text-center">
+                        <h3 className="text-[18px] md:text-[20px] font-bold text-[#1E1E1E] mb-1 md:mb-2 text-center">
                             {category.title}
                         </h3>
-                        <p className="text-[#555555] font-medium text-center">
+                        <p className="text-[#555555] font-medium text-sm md:text-base text-center">
                             {category.description}
                         </p>
                     </div>
