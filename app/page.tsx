@@ -2,6 +2,10 @@ import React from 'react';
 import Navbar from '@/components/Navbar';
 import Image from 'next/image';
 import PopularCategories from '@/components/PopularCategories';
+import SpecialDishes from '@/components/SpecialDishes';
+import Testimonials from '@/components/Testimonials';
+import Services from '@/components/Services';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
@@ -107,7 +111,19 @@ export default function Home() {
         <div className="py-12 md:py-20 bg-[#f9f9f9]/50">
           <PopularCategories />
         </div>
+
+        {/* Special Dishes */}
+        <SpecialDishes />
+
+        {/* Testimonials */}
+        <Testimonials />
+
+        {/* Services */}
+        <Services />
       </main>
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }
